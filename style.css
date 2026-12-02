@@ -1,0 +1,106 @@
+body{
+         display: flex;
+         margin: 0;
+         padding:0;
+overflow: hidden;
+}
+.b{
+    display:flex;
+       align-items: flex-start;
+
+}
+.yes{
+    display: flex;
+    justify-content: center;
+    width: 7vw;
+height: 3vh;
+      font-family: "Jersey 15", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 4px;
+    color: #926666;
+    font-size: large;
+}
+.no{
+    display: flex;
+    justify-content: center;
+    width: 7vw;
+height: 3vh;
+      font-family: "Jersey 15", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 4px;
+    color: #6d4646;
+    font-size: large;
+}
+.character{
+     display: flex;
+    justify-content: center;
+    margin: 4vw;
+width: 90vw;
+height: 20vh;
+    position: absolute;
+ top: 0;
+left: 1;
+
+}
+
+.arloFront{
+     display: flex;
+width: 30vw;
+height: 30vh;
+    position: absolute;
+ top: 40vh;
+left: 10vw;
+z-index: 2;
+}
+
+.mariFront{
+     display: flex;
+width: 20vw;
+height: 20vh;
+    position: absolute;
+ bottom: -30vh;
+left: 50vw;
+
+}
+
+.textBox{
+     display: flex;
+    justify-content: center;
+background-color: #86ac7e;
+    color: #86ac7e;
+    margin: 4vw;
+width: 90vw;
+height: 20vh;
+    position: absolute;
+ bottom: 0;
+left: 0;
+}
+
+.text{    
+      font-family: "Jersey 15", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 4px;
+    color: #ffffff;
+    margin: 4vw;
+    font-size: x-large;
+}
+
+.textmain{
+         display: flex;
+    width: 96vw;
+height: 96vh;
+    align-items:flex-end;
+}
+
+.background{
+             display: flex;
+    position: relative;
+
+    width: 100vw;
+height: 100vh;
+
+overflow: hidden;
+}
